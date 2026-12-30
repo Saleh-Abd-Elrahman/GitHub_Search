@@ -29,8 +29,8 @@ To get started with the GitHub Search application, follow these steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/github-search.git
-cd github-search
+git clone https://github.com/Saleh-Abd-Elrahman/GitHub_Search.git
+cd GitHub_Search
 
 # Install dependencies
 npm install
